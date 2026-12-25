@@ -1,11 +1,7 @@
 # Hi, I'm Malathi S
 
-Computer Science Engineering Student
-
-Interested in Software Development, Cybersecurity and Digital Forensics.
-
+3rd yr CSE Student who is interested in Software Development, Cybersecurity and Digital Forensics.
 Currently learning Java, Networking Fundamentals and exploring emerging technologies.
-
 Passionate about problem-solving, innovation and continuous learning.
 
 ### Tech Stack
